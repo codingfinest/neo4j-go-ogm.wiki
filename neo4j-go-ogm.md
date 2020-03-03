@@ -83,7 +83,7 @@ type Star struct {
 }
 ```
 
-**Runtime managed labels:** Labels can also be managed at runtime. An slice of strings (`[]string`) property tagged with `label` can be used to manage the label of the node at runtime. This slice cannot contain any label which can be found in another node contained within the parent node. For example:
+**Runtime managed labels:** Labels can also be managed at runtime. A slice of strings (`[]string`) property tagged with `label` can be used to manage the label of the node at runtime. This slice cannot contain any label which can be found in another node contained within the parent node. For example:
 
 ```
 type Blog struct {
