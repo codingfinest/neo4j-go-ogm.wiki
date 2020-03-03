@@ -190,19 +190,19 @@ when working with temporal properties, use a pointer. Example:
 
 ## Load and Save
 
-Entities can be loaded with the `Load` method and saved with the `Save` method. Both method take options which can specify the `depth` of `Load` or `Save`.
+Entities can be loaded with the `Load` method and saved with the `Save` method. Both method take options which can specify the `depth` of `Load` or `Save`. More docs to come
 
 ## Custom queries
 
-Sometimes there are some custom queries which return domain objects
+More docs to come
 
 ## Persistence events
 
-The package tests cases use events to keep track of time events such as; create, update, load and delete occured. See the test package for usage. More docs to come on this.
+The package tests cases use events to keep track of time events such as; create, update, load and delete occurred. See the test package for usage. More docs to come on this.
 
 ## Transactions
 
-See test case `TestTransactions` on how to use trasactions
+See test case `TestTransactions` on how to use trasactions. More docs to come
 
 
 
