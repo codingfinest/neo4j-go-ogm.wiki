@@ -29,7 +29,7 @@ The config object used to initiaize the OGM takes the following fields:
 * username: username to use to establish the database connection
 * passowrd: password
 * Log Level: Specifies the log level. Value of `NONE` turns logging off
-* Allow cyclic ref: Determine if cyclic references should be allowed on load of a database entities to a `struct`. For example: 
+* Allow cyclic ref: Determine if cyclic references should be allowed on load of database entities. For example: 
 ```
 type Person struct {
 	gogm.Node
